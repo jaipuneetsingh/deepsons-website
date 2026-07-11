@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Deepsons Fashion Centre – Hoshiarpur's trusted clothing store for men's, women's & kids' innerwear, hosiery and fashion wear. Railway Road, Punjab." />
+  <meta name="keywords" content="Deepsons Fashion, Hoshiarpur clothing store, innerwear Hoshiarpur, undergarments Punjab, Jockey Hoshiarpur, Rupa, Lux" />
+  <title>Deepsons Fashion Centre – Hoshiarpur, Punjab</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:   #0f2557;
+      --gold:   #c8982a;
+      --gold-l: #f5c842;
+      --saffron:#e86a2a;
+      --white:  #ffffff;
+      --gray:   #f5f6fa;
+      --text:   #1a1a2e;
+      --muted:  #6b7280;
+      --wa:     #25d366;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--text);
+      background: #fff;
+      overflow-x: hidden;
+    }
+
+    /* ── TOP BAR ── */
+    .topbar {
+      background: var(--navy);
+      color: rgba(255,255,255,0.85);
+      font-size: 12px;
+      padding: 6px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+    .topbar a { color: var(--gold-l); text-decoration: none; }
+
+    /* ── NAV ── */
+    nav {
+      background: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+    .nav-logo { display: flex; align-items: center; gap: 10px; }
+    .nav-logo .logo-icon {
+      width: 42px; height: 42px;
+      background: var(--navy);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+    }
+    .nav-logo .brand { line-height: 1.2; }
+    .nav-logo .brand-name { font-size: 15px; font-weight: 700; color: var(--navy); }
+    .nav-logo .brand-sub  { font-size: 10px; color: var(--muted); letter-spacing: 0.04em; }
+    .nav-links { display: flex; gap: 24px; list-style: none; }
+    .nav-links a { text-decoration: none; font-size: 13px; font-weight: 500; color: var(--text); transition: color .2s; }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--wa);
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex; align-items: center; gap: 6px;
+      text-decoration: none;
+      transition: opacity .2s;
+    }
+    .nav-cta:hover { opacity: .88; }
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .brand-name { font-size: 13px; }
+    }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #1a3a7a 60%, #0f2557 100%);
+      color: #fff;
+      padding: 70px 24px 80px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      pointer-events: none;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(200,152,42,0.25);
+      border: 1px solid var(--gold);
+      color: var(--gold-l);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      padding: 5px 16px;
+      border-radius: 20px;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 7vw, 52px);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 10px;
+      letter-spacing: -0.5px;
+    }
+    .hero h1 span { color: var(--gold-l); }
+    .hero-tagline {
+      font-size: clamp(14px, 3vw, 18px);
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 10px;
+      font-weight: 300;
+    }
+    .hero-hindi {
+      font-family: 'Noto Sans Gurmukhi', sans-serif;
+      font-size: 16px;
+      color: var(--gold-l);
+      margin-bottom: 30px;
+      opacity: .9;
+    }
+    .hero-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn-wa {
+      background: var(--wa);
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      display: flex; align-items: center; gap: 8px;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .btn-wa:hover { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(37,211,102,0.45); }
+    .btn-call {
+      background: transparent;
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 2px solid rgba(255,255,255,0.4);
+      display: flex; align-items: center; gap: 8px;
+      transition: border-color .2s, background .2s;
+    }
+    .btn-call:hover { border-color: var(--gold-l); background: rgba(255,255,255,0.08); }
+    .hero-stats {
+      display: flex; justify-content: center; gap: 40px;
+      margin-top: 50px;
+      flex-wrap: wrap;
+    }
+    .stat { text-align: center; }
+    .stat-num { font-size: 28px; font-weight: 800; color: var(--gold-l); }
+    .stat-label { font-size: 12px; color: rgba(255,255,255,0.65); text-transform: uppercase; letter-spacing: 0.05em; }
+
+    /* ── NOTICE STRIP ── */
+    .notice {
+      background: var(--gold);
+      color: var(--navy);
+      text-align: center;
+      padding: 10px 20px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* ── SECTION COMMON ── */
+    section { padding: 60px 24px; max-width: 1100px; margin: 0 auto; }
+    .section-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .section-title { font-size: clamp(22px, 4vw, 32px); font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+    .section-sub { color: var(--muted); font-size: 14px; line-height: 1.7; max-width: 540px; }
+    .section-head { margin-bottom: 36px; }
+
+    /* ── CATEGORIES GRID ── */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 16px;
+    }
+    .cat-card {
+      background: var(--gray);
+      border-radius: 16px;
+      padding: 24px 16px;
+      text-align: center;
+      cursor: default;
+      transition: transform .2s, box-shadow .2s;
+      border: 2px solid transparent;
+    }
+    .cat-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(15,37,87,0.12); border-color: var(--gold); }
+    .cat-icon { font-size: 38px; margin-bottom: 10px; }
+    .cat-name { font-size: 13px; font-weight: 600; color: var(--navy); }
+    .cat-desc { font-size: 11px; color: var(--muted); margin-top: 4px; }
+
+    /* ── BRANDS ── */
+    .brands-wrap { background: var(--gray); padding: 40px 24px; text-align: center; }
+    .brands-title { font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 24px; }
+    .brands-grid {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;
+      max-width: 900px; margin: 0 auto;
+    }
+    .brand-pill {
+      background: #fff;
+      border: 1.5px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 10px 22px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.04em;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .brand-pill:hover { border-color: var(--gold); box-shadow: 0 2px 12px rgba(200,152,42,0.2); }
+
+    /* ── WHY US ── */
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+    .why-card {
+      background: #fff;
+      border: 1.5px solid #e8eaf0;
+      border-radius: 16px;
+      padding: 24px 20px;
+    }
+    .why-icon { font-size: 32px; margin-bottom: 12px; }
+    .why-title { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    .why-text { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+    /* ── LOCATION ── */
+    .location-wrap { background: var(--navy); color: #fff; padding: 60px 24px; }
+    .location-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+    @media (max-width: 720px) { .location-inner { grid-template-columns: 1fr; } }
+    .location-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-l); margin-bottom: 8px; }
+    .location-title { font-size: 26px; font-weight: 700; margin-bottom: 24px; }
+    .contact-row { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 20px; }
+    .contact-icon { font-size: 20px; margin-top: 2px; flex-shrink: 0; }
+    .contact-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: rgba(255,255,255,0.55); margin-bottom: 3px; }
+    .contact-value { font-size: 15px; font-weight: 500; }
+    .contact-value a { color: var(--gold-l); text-decoration: none; }
+    .map-wrap { border-radius: 16px; overflow: hidden; height: 280px; background: rgba(255,255,255,0.08); }
+    .map-wrap iframe { width: 100%; height: 100%; border: 0; }
+    .hours-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; margin-top: 6px; }
+    .hour-row { font-size: 13px; color: rgba(255,255,255,0.75); }
+
+    /* ── CTA BANNER ── */
+    .cta-banner {
+      background: linear-gradient(90deg, var(--saffron), var(--gold));
+      padding: 50px 24px;
+      text-align: center;
+    }
+    .cta-banner h2 { font-size: clamp(20px, 4vw, 28px); font-weight: 700; color: #fff; margin-bottom: 8px; }
+    .cta-banner p { color: rgba(255,255,255,0.85); font-size: 14px; margin-bottom: 24px; }
+    .cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn-white {
+      background: #fff;
+      color: var(--saffron);
+      padding: 13px 28px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex; align-items: center; gap: 8px;
+      transition: transform .2s;
+    }
+    .btn-white:hover { transform: translateY(-2px); }
+    .btn-outline-w {
+      background: transparent;
+      color: #fff;
+      border: 2px solid rgba(255,255,255,0.6);
+      padding: 13px 28px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      display: flex; align-items: center; gap: 8px;
+      transition: border-color .2s;
+    }
+    .btn-outline-w:hover { border-color: #fff; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #08163a;
+      color: rgba(255,255,255,0.7);
+      padding: 30px 24px;
+      text-align: center;
+      font-size: 13px;
+    }
+    footer a { color: var(--gold-l); text-decoration: none; }
+    footer .footer-brand { font-size: 16px; font-weight: 700; color: #fff; margin-bottom: 6px; }
+
+    /* ── FLOATING WA ── */
+    .float-wa {
+      position: fixed;
+      bottom: 24px;
+      right: 20px;
+      width: 58px;
+      height: 58px;
+      background: var(--wa);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 28px;
+      text-decoration: none;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.5);
+      z-index: 999;
+      transition: transform .2s;
+      animation: pulse-wa 2.5s infinite;
+    }
+    .float-wa:hover { transform: scale(1.08); }
+    @keyframes pulse-wa {
+      0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.5); }
+      50%       { box-shadow: 0 4px 32px rgba(37,211,102,0.8); }
+    }
+
+    /* ── DIVIDER ── */
+    .divider { height: 1px; background: #e8eaf0; max-width: 1100px; margin: 0 auto; }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <span>📍 Railway Road, near Gurudwara Singh Sabha, Hoshiarpur – 146001</span>
+    <span>📞 <a href="tel:+919878704455">+91 98787 04455</a> &nbsp;|&nbsp; Mon–Sun: 9 AM – 9 PM</span>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">
+      <div class="logo-icon">👔</div>
+      <div class="brand">
+        <div class="brand-name">Deepsons Fashion Centre</div>
+        <div class="brand-sub">Hoshiarpur, Punjab since 1990s</div>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#products">Products</a></li>
+      <li><a href="#brands">Brands</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#location">Visit Us</a></li>
+    </ul>
+    <a class="nav-cta" href="https://wa.me/919878704455?text=Hi%20Deepsons%20Fashion%20Centre!%20I%20would%20like%20to%20enquire%20about%20your%20products." target="_blank">
+      💬 WhatsApp Us
+    </a>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-badge">⭐ Hoshiarpur's Trusted Fashion Store</div>
+    <h1>Deepsons<br><span>Fashion Centre</span></h1>
+    <p class="hero-tagline">Men · Women · Kids · Innerwear · Hosiery · Fashion Wear</p>
+    <p class="hero-hindi">ਦੀਪਸਨਜ਼ ਫੈਸ਼ਨ ਸੈਂਟਰ — ਹੁਸ਼ਿਆਰਪੁਰ</p>
+    <div class="hero-btns">
+      <a class="btn-wa" href="https://wa.me/919878704455?text=Hi%20Deepsons!%20I%20want%20to%20enquire%20about%20products." target="_blank">
+        <span>💬</span> Order on WhatsApp
+      </a>
+      <a class="btn-call" href="tel:+919878704455">
+        <span>📞</span> Call Now
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">25+</div><div class="stat-label">Years of Trust</div></div>
+      <div class="stat"><div class="stat-num">50+</div><div class="stat-label">Top Brands</div></div>
+      <div class="stat"><div class="stat-num">1000s</div><div class="stat-label">Happy Families</div></div>
+    </div>
+  </div>
+
+  <!-- NOTICE -->
+  <div class="notice">
+    🎉 &nbsp;New stock arrived! Premium innerwear, thermals & winter collection now available &nbsp;·&nbsp;
+    <a href="tel:+919878704455" style="color:var(--navy);font-weight:700;">Call +91 98787 04455</a>
+  </div>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <div class="section-head">
+      <div class="section-label">What We Offer</div>
+      <div class="section-title">Shop by Category</div>
+      <div class="section-sub">From everyday essentials to premium brands — everything under one roof at Railway Road.</div>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card">
+        <div class="cat-icon">🩳</div>
+        <div class="cat-name">Men's Innerwear</div>
+        <div class="cat-desc">Vests, briefs, trunks, boxers</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon">👙</div>
+        <div class="cat-name">Women's Innerwear</div>
+        <div class="cat-desc">Bras, panties, camisoles, slips</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon">🧸</div>
+        <div class="cat-name">Kids' Innerwear</div>
+        <div class="cat-desc">Boys & girls, all sizes</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon">🧦</div>
+        <div class="cat-name">Socks & Hosiery</div>
+        <div class="cat-desc">Men, women & kids socks</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon">🥶</div>
+        <div class="cat-name">Thermal Wear</div>
+        <div class="cat-desc">Winter thermals for all ages</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon">😴</div>
+        <div class="cat-name">Sleepwear</div>
+        <div class="cat-desc">Nightwear, pyjamas, loungewear</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon">🏃</div>
+        <div class="cat-name">Activewear</div>
+        <div class="cat-desc">Tracks, gym wear, t-shirts</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon">👗</div>
+        <div class="cat-name">Fashion Wear</div>
+        <div class="cat-desc">Casual tops, kurtas, leggings</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- BRANDS -->
+  <div class="brands-wrap" id="brands">
+    <div class="brands-title">Top Brands We Carry</div>
+    <div class="brands-grid">
+      <div class="brand-pill">Jockey</div>
+      <div class="brand-pill">Rupa</div>
+      <div class="brand-pill">Lux</div>
+      <div class="brand-pill">Dollar</div>
+      <div class="brand-pill">VIP</div>
+      <div class="brand-pill">Amul Macho</div>
+      <div class="brand-pill">Bodycare</div>
+      <div class="brand-pill">Macroman</div>
+      <div class="brand-pill">Dixcy Scott</div>
+      <div class="brand-pill">Enamor</div>
+      <div class="brand-pill">Groversons</div>
+      <div class="brand-pill">Monte Carlo</div>
+    </div>
+  </div>
+
+  <!-- WHY US -->
+  <section id="about">
+    <div class="section-head">
+      <div class="section-label">Why Choose Us</div>
+      <div class="section-title">Trusted by Hoshiarpur<br>for Generations</div>
+      <div class="section-sub">A family-run store with decades of experience, genuine products and honest pricing.</div>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">✅</div>
+        <div class="why-title">100% Genuine Products</div>
+        <div class="why-text">All brands are sourced directly from authorised distributors. No fakes, no compromise.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💰</div>
+        <div class="why-title">Best Prices in Hoshiarpur</div>
+        <div class="why-text">We keep our margins fair. Get MRP or better pricing on all products.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🏠</div>
+        <div class="why-title">Family-Run Since the 90s</div>
+        <div class="why-text">Three decades of serving Hoshiarpur families. Your trust is our legacy.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💬</div>
+        <div class="why-title">WhatsApp Enquiries</div>
+        <div class="why-text">Message us on WhatsApp to check availability, sizes or to place your order.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📦</div>
+        <div class="why-title">Wide Size Range</div>
+        <div class="why-text">XS to 5XL in most categories. We stock for every body type.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🕐</div>
+        <div class="why-title">Open 7 Days a Week</div>
+        <div class="why-text">Monday to Sunday, 9 AM to 9 PM. We're here when you need us.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <div class="location-wrap" id="location">
+    <div class="location-inner">
+      <div>
+        <div class="location-label">Find Us</div>
+        <div class="location-title">Visit Our Store</div>
+        <div class="contact-row">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Address</div>
+            <div class="contact-value">Railway Road, near Gurudwara Singh Sabha,<br>Hoshiarpur, Punjab – 146001, India</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value"><a href="tel:+919878704455">+91 98787 04455</a></div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">💬</div>
+          <div>
+            <div class="contact-label">WhatsApp</div>
+            <div class="contact-value">
+              <a href="https://wa.me/919878704455?text=Hi%20Deepsons%20Fashion%20Centre!" target="_blank">
+                Message us on WhatsApp →
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <div class="contact-label">Store Hours</div>
+            <div class="hours-grid">
+              <div class="hour-row">Mon – Sat</div><div class="hour-row">9:00 AM – 9:00 PM</div>
+              <div class="hour-row">Sunday</div><div class="hour-row">10:00 AM – 8:00 PM</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3399.5!2d75.9118!3d31.5343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391af3e8a1b6d8b1%3A0x0!2sDeepsons+Fashion+Centre%2C+Railway+Road%2C+Hoshiarpur%2C+Punjab+146001!5e0!3m2!1sen!2sin!4v1699999999999!5m2!1sen!2sin"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <a href="https://maps.google.com/?q=Deepsons+Fashion+Centre+Railway+Road+Hoshiarpur+Punjab" target="_blank"
+          style="display:inline-block;margin-top:12px;color:var(--gold-l);font-size:13px;font-weight:600;text-decoration:none;">
+          📍 Open in Google Maps →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA BANNER -->
+  <div class="cta-banner">
+    <h2>Need a product? Just message us! 💬</h2>
+    <p>Check availability, ask about sizes, or enquire about bulk orders — we reply fast on WhatsApp.</p>
+    <div class="cta-btns">
+      <a class="btn-white" href="https://wa.me/919878704455?text=Hi%20Deepsons!%20I%20want%20to%20enquire%20about%20products." target="_blank">
+        💬 WhatsApp Order
+      </a>
+      <a class="btn-outline-w" href="tel:+919878704455">
+        📞 Call +91 98787 04455
+      </a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">Deepsons Fashion Centre</div>
+    <p>Railway Road, near Gurudwara Singh Sabha, Hoshiarpur, Punjab – 146001</p>
+    <p style="margin-top:6px;">📞 <a href="tel:+919878704455">+91 98787 04455</a> &nbsp;|&nbsp; 💬 <a href="https://wa.me/919878704455" target="_blank">WhatsApp Us</a></p>
+    <p style="margin-top:14px;font-size:11px;opacity:.5;">© 2025 Deepsons Fashion Centre. All rights reserved.</p>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a class="float-wa" href="https://wa.me/919878704455?text=Hi%20Deepsons%20Fashion%20Centre!%20I%20am%20interested%20in%20your%20products." target="_blank" title="Chat on WhatsApp">
+    💬
+  </a>
+
+</body>
+</html>
